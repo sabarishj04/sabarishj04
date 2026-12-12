@@ -22,12 +22,10 @@ I am a first-year B.Tech Artificial Intelligence and Data Science student buildi
 AI-assisted sustainability project focused on estimating the environmental impact of waste materials.
 - **Links:** [GitHub](https://github.com/sabarishj04/ecotransform-ai) · [Live Demo](https://ecotransform-ai.onrender.com/)
 - **My Contributions:** Website and GitHub updates, testing workflows, identifying errors, using AI tools to improve the prototype, and preparing presentation and demo materials.
-- **Achievement:** Top 20 Finalist – Compute 50, PSG College of Technology *(participated in the final round; did not win)*.
 
 ### FlowGuard AI
-AI-based intelligent traffic monitoring and road safety prototype exploring vehicle detection, tracking, traffic-density analysis, and monitoring dashboards.
+An AI-assisted intelligent traffic monitoring and road safety prototype exploring vehicle detection, traffic-density analysis, and monitoring dashboards. I was involved in prototyping, testing, and presentation preparation using AI-assisted development tools.
 - **Links:** [GitHub](https://github.com/sabarishj04/flowguard-ai) · [Live Demo](https://flowguard-ai-fcri.onrender.com/)
-- **Development Note:** Built with AI-assisted development; not claiming independent development of every component.
 
 ### SeatSmart AI
 AI-assisted examination seating management prototype featuring teacher/student portal concepts and automated seating generation.
@@ -88,12 +86,3 @@ Class-level group project focused on converting waste materials into useful reso
 
 ### Webinars
 - Anatomy of an AI Agent Hijack: Breaking Multi-Agent Workflows – EC-Council
-
----
-
-## Contact
-
-- **Portfolio:** [https://sabarishj04.github.io/portfolio/](https://sabarishj04.github.io/portfolio/)
-- **LinkedIn:** [https://www.linkedin.com/in/sabarish-j-023b67430/](https://www.linkedin.com/in/sabarish-j-023b67430/)
-- **Email:** [sabarishj0412@gmail.com](mailto:sabarishj0412@gmail.com)
-- **GitHub:** [https://github.com/sabarishj04](https://github.com/sabarishj04)
